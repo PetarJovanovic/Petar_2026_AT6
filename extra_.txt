@@ -1,0 +1,1 @@
+UserInputValidator is a class that checks a list of strings and returns only positive integers as a new list. It also has a method that displays the validation result.
